@@ -1,0 +1,132 @@
+/* New customer sections use the storefront's white, red and graphite tokens. */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.info-hero h1 { overflow-wrap: anywhere; }
+.info-hero .lede { font-size: 17px; line-height: 1.65; }
+.info-nav a { line-height: 1.45; }
+.info-page p, .info-page li, .info-page dd, .info-page td { line-height: 1.7; }
+.info-content a:not(.btn):not(.offer-card):not(.cat):hover { color: var(--seal); }
+.info-section > p a, .info-details a, .info-small a { text-decoration: underline; text-underline-offset: 4px; }
+.info-small { font-size: 13px !important; color: var(--ink-3); margin-top: 18px !important; }
+.offer-feature { display: grid; grid-template-columns: 1.2fr 1fr; border: 1px solid var(--rule); }
+.offer-feature > div { padding: clamp(24px, 3vw, 40px); align-self: center; }
+.offer-feature h2 { font-size: clamp(27px, 3vw, 39px); margin: 20px 0; }
+.offer-feature p:not(.kicker) { font-size: 16px; color: var(--ink-2); margin-bottom: 24px; }
+.offer-feature > img { width: 100%; height: 100%; max-height: 470px; object-fit: cover; }
+.offer-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
+.offer-card { padding: clamp(24px, 3vw, 36px); border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 18px; transition: border-color .2s; }
+.offer-card .kicker { font-size: 10px; line-height: 1.6; }
+.offer-card h3 { font-family: var(--font-heading); font-weight: 600; font-size: clamp(27px, 2.5vw, 33px); line-height: 1.3; margin: 0; }
+.offer-card p { font-size: 15px; color: var(--ink-2); margin: 0 0 12px; }
+.offer-card__link { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; margin-top: auto; }
+.offer-card__link svg, .customer-link-list svg { width: 18px; height: 18px; flex: none; }
+.offer-card:hover .offer-card__link { color: var(--seal); }
+.info-products.plate { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.info-products .item__name { line-height: 1.5; }
+.certificate-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px,4vw,40px); align-items: start; }
+.certificate-gallery > img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border: 1px solid var(--rule); }
+.certificate-thumbs { display: flex; gap: 10px; margin-top: 12px; }
+.certificate-thumbs button { width: 64px; height: 64px; padding: 0; background: var(--paper); border: 1px solid var(--rule); cursor: pointer; }
+.certificate-thumbs button[aria-pressed="true"] { border-color: var(--ink); }
+.certificate-thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.certificate-choice fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.certificate-choice legend { font-size: 18px; font-weight: 600; margin-bottom: 18px; }
+.amount-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.amount-options label { position: relative; cursor: pointer; }
+.amount-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.amount-options span { display: flex; min-height: 48px; align-items: center; justify-content: center; padding: 8px; border: 1px solid var(--rule); font-size: 15px; }
+.amount-options input:checked + span { background: var(--graphite); color: var(--on-graphite); border-color: var(--graphite); font-weight: 600; }
+.amount-options input:focus-visible + span { outline: 2px solid var(--seal); outline-offset: 3px; }
+.amount-options label:hover span { border-color: var(--ink); }
+#certificate-custom-wrap { margin-top: 20px; }
+.field-label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+.customer-input { width: 100%; min-width: 0; min-height: 48px; border: 1px solid var(--rule-mid); border-radius: 0; padding: 10px 12px; background: var(--paper); color: var(--ink); font-size: 17px; font-family: var(--font-ui); }
+.customer-input:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
+.field-error { min-height: 0; margin: 8px 0 0; color: var(--seal); font-size: 13px; }
+.field-error:empty { display: none; }
+.certificate-total { display: grid; gap: 8px; padding: 24px 0; margin-top: 24px; border-top: 1px solid var(--rule); }
+.certificate-total > span { font-size: 13px; color: var(--ink-2); }
+.certificate-total output { font-size: 31px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.certificate-choice > p { font-size: 14px; color: var(--ink-2); margin-bottom: 20px; }
+.certificate-choice > .btn { width: 100%; }
+.certificate-contact { border-top: 1px solid var(--rule); padding-top: 20px; margin-top: 24px; }
+.certificate-contact > p { margin: 0; font-size: 15px; }
+.certificate-contact .btn { width: 100%; font-size: 10px; padding-inline: 12px; }
+.trade-banner { padding: clamp(24px,3vw,36px); border-block: 1px solid var(--rule-hard); display: flex; align-items: center; gap: 30px; }
+.trade-banner__number { font-size: clamp(52px,6vw,78px); line-height: 1.1; font-weight: 600; letter-spacing: -.05em; color: var(--seal); }
+.trade-banner h2 { font-family: var(--font-ui); font-weight: 600; font-size: 23px; letter-spacing: 0; margin-bottom: 8px; }
+.trade-banner p { font-size: 15px; color: var(--ink-2); margin: 0; }
+.info-steps strong { display: inline-block; margin-bottom: 8px; color: var(--ink); font-weight: 600; }
+.table-scroll { overflow-x: auto; }
+.customer-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 15px; }
+.customer-table th, .customer-table td { padding: 18px 12px; border-bottom: 1px solid var(--rule); font-weight: 400; }
+.customer-table thead th { font-size: 12px; font-weight: 600; color: var(--ink-2); border-top: 1px solid var(--rule); }
+.customer-table td:last-child, .customer-table th:last-child { text-align: right; }
+.trade-calculator { border: 1px solid var(--rule); padding: clamp(20px,3vw,32px); }
+.trade-calculator h2 { font-size: 29px; margin: 0 0 14px; }
+.trade-calculator > div > p { font-size: 14px; color: var(--ink-2); max-width: 60ch; margin-bottom: 24px; }
+.customer-fields { display: grid; grid-template-columns: .7fr 1fr 1.2fr; gap: 16px; align-items: end; }
+.customer-fields .field-label { font-size: 12px; line-height: 1.5; }
+.trade-results { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; border-top: 1px solid var(--rule); padding-top: 24px; margin-top: 24px; }
+.trade-results > div { display: grid; gap: 10px; align-content: start; }
+.trade-results span { font-size: 12px; color: var(--ink-2); }
+.trade-results output { font-size: clamp(20px,2.2vw,27px); line-height: 1.4; font-weight: 600; overflow-wrap: anywhere; }
+.trade-results > div:last-child output { color: var(--seal); }
+.celebration-intro { padding: clamp(28px,4vw,48px); border: 1px solid var(--rule); }
+.celebration-intro h2 { font-size: clamp(32px,4vw,49px); margin-block: 24px; }
+.celebration-intro > p:last-child { font-size: 17px; color: var(--ink-2); max-width: 52ch; margin: 0; }
+.customer-list { padding-left: 20px; margin: 0; font-size: 15px; color: var(--ink-2); }
+.customer-list li + li { margin-top: 12px; }
+.about-intro { display: grid; grid-template-columns: .8fr 1fr; gap: 32px; align-items: start; }
+.about-intro img { width: 100%; height: auto; max-height: 520px; object-fit: cover; }
+.about-intro h2 { font-size: clamp(28px,3vw,37px); margin: 20px 0; }
+.about-intro p:not(.kicker) { font-size: 15px; color: var(--ink-2); }
+.legal-list { margin-top: 20px; }
+.legal-list > div { grid-template-columns: .8fr 1.2fr; }
+.legal-list dd { text-align: left; overflow-wrap: anywhere; }
+.customer-link-list { border-top: 1px solid var(--rule); }
+.customer-link-list a { display: flex; justify-content: space-between; align-items: center; min-height: 56px; gap: 20px; border-bottom: 1px solid var(--rule); padding: 14px 0; font-size: 15px; }
+.mobile-menu__heading { font-size: 10px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .13em; margin: 24px 0 6px; font-weight: 600; }
+.foot__legal { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot__bottom { flex-wrap: wrap; gap: 16px 24px; }
+.font-credit { font-size: 12px !important; color: var(--ink-3); }
+@media (max-width: 1024px) {
+  .info-products.plate { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .certificate-layout { grid-template-columns: 1fr; }
+  .certificate-gallery { max-width: 520px; }
+  .info-products .item__name { font-size: 13px; }
+  .offer-feature { grid-template-columns: 1fr 1fr; }
+  .customer-fields { grid-template-columns: 1fr 1fr; }
+  .customer-fields > div:last-child { grid-column: 1/-1; }
+}
+@media (max-width: 700px) {
+  .info-page { padding-top: 22px; }
+  .info-hero h1 { font-size: clamp(29px,7.7vw,41px); line-height: 1.26; }
+  .info-hero .lede { font-size: 16px; }
+  .info-section > h2 { font-size: 29px; }
+  .info-steps li { display: block; position: relative; padding-left: 48px; }
+  .info-steps li::before { position: absolute; left: 0; top: 16px; }
+  .offer-feature { grid-template-columns: 1fr; }
+  .offer-feature > img { max-height: 300px; aspect-ratio: 1.25; object-position: center 35%; }
+  .offer-grid { grid-template-columns: 1fr; }
+  .offer-card { padding: 24px; }
+  .offer-card h3 { font-size: 30px; }
+  .offer-card__link { font-size: 12px; }
+  .trade-banner { display: block; }
+  .trade-banner__number { display: block; margin-bottom: 20px; }
+  .trade-banner h2 { font-size: 20px; }
+  .trade-results { grid-template-columns: 1fr; gap: 16px; }
+  .trade-results > div { grid-template-columns: 1fr auto; gap: 12px; align-items: center; }
+  .trade-results span { max-width: 17ch; }
+  .trade-results output { font-size: 21px; text-align: right; }
+  .customer-fields { gap: 16px 12px; }
+  .about-intro { grid-template-columns: 1fr; }
+  .about-intro img { max-height: 330px; object-position: center 40%; }
+  .legal-list > div { grid-template-columns: 1fr; gap: 5px; }
+  .legal-list dd { text-align: left; }
+  .info-actions { align-items: stretch; }
+  .info-actions .btn { min-height: 48px; line-height: 1.6; white-space: normal; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .offer-card { transition: none; } }
+
+/* Prices and quote totals are the strongest text accents. */
+.certificate-total output, .trade-results output, .trade-banner__number { font-weight: 700; }

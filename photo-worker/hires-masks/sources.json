@@ -1,0 +1,33 @@
+{
+  "pendant-13-1.jpeg": {
+    "source_sha256": "3a54f411b26ccba99a94d18ed94a19314adf36ee141237fb98a40ac1cdab06bc",
+    "review": "Reviewed opaque interior aligned to original composition; model outline retained.",
+    "thumbnailTransform": [
+      0.99948753910863,
+      0.09254647023571258,
+      0.032395289347415306
+    ]
+  },
+  "wedding-11-1.jpg": {
+    "source_sha256": "3c68c580142fa6f781b2ec05966ded8be56280d01dd10e57ccd159a4e2b1cf11",
+    "review": "Reviewed opaque interior aligned to original composition; model outline retained.",
+    "thumbnailTransform": [
+      1.000022489445209,
+      -0.02359192324878604,
+      0.03592072586939453
+    ]
+  },
+  "wedding-14-1.jpg": {
+    "source_sha256": "5a56fc210969410a35b9e6b55b2d3390ea53fbd9328dd7e7337928126ece4231",
+    "review": "Reviewed opaque interior aligned to original composition; model outline retained.",
+    "thumbnailTransform": [
+      0.768980879537481,
+      24.06454993178896,
+      25.112133556533912
+    ]
+  },
+  "ring-08-1.jpg": {
+    "source_sha256": "f23a1adb56d0c0ee746ab83e95ce3d8395eeb75c6eca20cbc26c41bbe1de511b",
+    "review": "Restore enclosed transparent highlight on lower shank; preserve the real ring opening and original RGB."
+  }
+}

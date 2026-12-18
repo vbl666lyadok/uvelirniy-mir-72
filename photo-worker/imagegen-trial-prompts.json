@@ -1,0 +1,26 @@
+[
+  {
+    "id": "wedding-11",
+    "tool": "image_gen",
+    "purpose": "Preview experiment only; production uses alpha-only BiRefNet masks on original RGB.",
+    "prompt": "Use case: background-extraction. Edit target: the single attached original catalog photograph, a square 200x200 image. Remove only the white background into true alpha transparency. CRITICAL: this result is used solely as an ALPHA MASK applied back to the unchanged original RGB pixels. Therefore maintain pixel-perfect normalized geometric alignment with the input: identical square canvas, identical framing, scale, position, tilt, silhouette and crop. Do NOT center, enlarge, shrink, rotate, recompose, beautify, redraw, sharpen or repair the jewelry. Do not add margins, objects, text, checkered backdrop, or solid backdrop. Keep foreground interiors fully opaque and clean anti-aliased edges. A white-metal wedding ring. The large oval opening through the ring must be transparent. Keep ALL bright white reflections on metal opaque, including the very bright top-left and inner band. Preserve the tiny embedded round stone and markings. Preserve the original soft cast shadow as neutral semitransparent shadow. Output a single square transparent-background PNG at the same aspect ratio, with no scene or layout change."
+  },
+  {
+    "id": "ring-02",
+    "tool": "image_gen",
+    "purpose": "Preview experiment only; production uses alpha-only BiRefNet masks on original RGB.",
+    "prompt": "Use case: background-extraction. Edit target: the single attached original catalog photograph, a square 200x200 image. Remove only the white background into true alpha transparency. CRITICAL: this result is used solely as an ALPHA MASK applied back to the unchanged original RGB pixels. Therefore maintain pixel-perfect normalized geometric alignment with the input: identical square canvas, identical framing, scale, position, tilt, silhouette and crop. Do NOT center, enlarge, shrink, rotate, recompose, beautify, redraw, sharpen or repair the jewelry. Do not add margins, objects, text, checkered backdrop, or solid backdrop. Keep foreground interiors fully opaque and clean anti-aliased edges. A yellow-gold ring with several white stones. The opening inside the ring must be transparent. Preserve all gold surfaces, tiny settings, and every stone and bright white highlight as opaque foreground. Preserve the faint original shadow as semitransparent. Output a single square transparent-background PNG at the same aspect ratio, with no scene or layout change."
+  },
+  {
+    "id": "earrings-04",
+    "tool": "image_gen",
+    "purpose": "Preview experiment only; production uses alpha-only BiRefNet masks on original RGB.",
+    "prompt": "Use case: background-extraction. Edit target: the single attached original catalog photograph, a square 200x200 image. Remove only the white background into true alpha transparency. CRITICAL: this result is used solely as an ALPHA MASK applied back to the unchanged original RGB pixels. Therefore maintain pixel-perfect normalized geometric alignment with the input: identical square canvas, identical framing, scale, position, tilt, silhouette and crop. Do NOT center, enlarge, shrink, rotate, recompose, beautify, redraw, sharpen or repair the jewelry. Do not add margins, objects, text, checkered backdrop, or solid backdrop. Keep foreground interiors fully opaque and clean anti-aliased edges. Exactly TWO matching dangling yellow-gold earrings with square diamond pendants. Preserve both earrings and their exact positions and sizes. Make the white space BETWEEN the earrings transparent, and genuine gaps inside the hooks transparent. Do not erase the white square stones or white metallic highlights. Output a single square transparent-background PNG at the same aspect ratio, with no scene or layout change."
+  },
+  {
+    "id": "chain-01",
+    "tool": "image_gen",
+    "purpose": "Preview experiment only; production uses alpha-only BiRefNet masks on original RGB.",
+    "prompt": "Use case: background-extraction. Edit target: the single attached original catalog photograph, a square 200x200 image. Remove only the white background into true alpha transparency. CRITICAL: this result is used solely as an ALPHA MASK applied back to the unchanged original RGB pixels. Therefore maintain pixel-perfect normalized geometric alignment with the input: identical square canvas, identical framing, scale, position, tilt, silhouette and crop. Do NOT center, enlarge, shrink, rotate, recompose, beautify, redraw, sharpen or repair the jewelry. Do not add margins, objects, text, checkered backdrop, or solid backdrop. Keep foreground interiors fully opaque and clean anti-aliased edges. A jewelry catalog montage with a thin gold necklace arc across the top, a large diagonal linked gold chain cropped at both left and right frame edges, and a clasp near bottom-right also cropped at right. Preserve ALL these disconnected components at their exact original locations, including the extremely thin top chain. Transparent white gaps between links and throughout the backdrop. Do not reconstruct beyond cropped frame edges. Output a single square transparent-background PNG at the same aspect ratio, with no scene or layout change."
+  }
+]

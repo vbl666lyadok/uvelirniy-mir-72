@@ -1,0 +1,54 @@
+[
+  {
+    "family": "cormorantgaramond",
+    "source": "https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/CormorantGaramond[wght].ttf",
+    "license": "https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt",
+    "sha256": "c675c488d80eba3764326cd81c4867d1be5a06cec1750f9469c4d64a871a211f",
+    "cyrillic": true,
+    "axes": {
+      "wght": [
+        300.0,
+        700.0
+      ]
+    }
+  },
+  {
+    "family": "manrope",
+    "source": "https://github.com/google/fonts/blob/main/ofl/manrope/Manrope[wght].ttf",
+    "license": "https://github.com/google/fonts/blob/main/ofl/manrope/OFL.txt",
+    "sha256": "dce6f5d6228aaae75bd6f7940585ff012786b45e86a6ad3707f233728c4baf6e",
+    "cyrillic": true,
+    "axes": {
+      "wght": [
+        200.0,
+        800.0
+      ]
+    }
+  },
+  {
+    "family": "lora",
+    "source": "https://github.com/google/fonts/blob/main/ofl/lora/Lora[wght].ttf",
+    "license": "https://github.com/google/fonts/blob/main/ofl/lora/OFL.txt",
+    "sha256": "916f3e53ce0171d9aa18062672b5f3da4b0acd24aef9544597d33f88212e7354",
+    "cyrillic": true,
+    "axes": {
+      "wght": [
+        400.0,
+        700.0
+      ]
+    }
+  },
+  {
+    "family": "golostext",
+    "source": "https://github.com/google/fonts/blob/main/ofl/golostext/GolosText[wght].ttf",
+    "license": "https://github.com/google/fonts/blob/main/ofl/golostext/OFL.txt",
+    "sha256": "e7be443a2e551057387c243515c7569fa1027bf3d2a4aa0c1b85fd1655b1b33f",
+    "cyrillic": true,
+    "axes": {
+      "wght": [
+        400.0,
+        900.0
+      ]
+    }
+  }
+]

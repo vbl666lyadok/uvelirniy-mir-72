@@ -1,0 +1,56 @@
+/* Approved variant 01: Cormorant Garamond + Manrope. Local OFL fonts. */
+@font-face {
+  font-family: 'Manrope';
+  src: url('assets/fonts/proposals/manrope.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('assets/fonts/proposals/cormorantgaramond.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+:root {
+  --font-ui: 'Manrope', Arial, sans-serif;
+  --font-heading: 'Manrope', Arial, sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+}
+body { font-family: var(--font-ui); font-weight: 400; }
+button, input, select, textarea { font-family: inherit; }
+h1, h2, h3, h4 { font-family: var(--font-ui); font-weight: 600; }
+.d1, .d2, .d3 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; }
+.d1 { line-height: 1.16; letter-spacing: -.035em; }
+.d2 { line-height: 1.24; letter-spacing: -.025em; }
+.home-hero .d1 { max-width: none; font-family: var(--font-display); font-weight: 600; }
+/* Functional titles and controls keep the readable sans-serif face. */
+.btn, .nav > a, .nav__item > a, .mobile-menu a,
+.item__name, .kicker, .more, .text-button,
+.filter-panel .fgroup summary, .filter-panel__head h2,
+.product-sizing .opt__head h2, .product-fold > summary,
+.info-details > summary, .info-nav a[aria-current="page"],
+.price-pair__discount, .pager [aria-current],
+.size:not(:disabled), #variant-choice label {
+  font-family: var(--font-ui); font-weight: 600;
+}
+.item__name { color: var(--ink); }
+.pdp--refresh .pdp__title h1 { font-family: var(--font-ui); font-weight: 600; letter-spacing: -.02em; }
+.trust h3, .cat b, .salon h3, .hero-feature__caption b,
+.info-card h2, .info-card h3, .info-salon h2,
+.offer-card h3, .trade-banner h2 { font-family: var(--font-ui); font-weight: 600; }
+.info-review blockquote { font-family: var(--font-ui); }
+.info-card strong, .info-highlight b, .info-review figcaption b { font-weight: 600; }
+.num { font-family: var(--font-ui); font-variant-numeric: tabular-nums; }
+.pdp__price b, .price-pair__current, .item__price,
+.buybar__t b, .cart-total b { font-family: var(--font-ui); font-weight: 700; }
+.price-pair__old { font-weight: 400; }
+.customer-table th, .customer-table td { font-weight: 400; }
+.customer-table thead th { font-weight: 600; }
+.size[aria-pressed="true"], .amount-options input:checked + span { font-weight: 600; }
+@media (max-width: 600px) {
+  .home-hero .d1 { font-size: clamp(34px, 9.5vw, 43px); }
+  .sec .d2, .home-wedding .d2, .gift-feature .d2 { font-size: clamp(28px, 8vw, 36px); }
+  .product-info .d1 { font-size: clamp(27px, 7.5vw, 35px); }
+}

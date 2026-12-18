@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily exchange staging cleanup
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+Unit=um-exchange-cleanup.service
+
+[Install]
+WantedBy=timers.target

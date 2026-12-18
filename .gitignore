@@ -1,0 +1,29 @@
+# Секреты и рабочие данные: базы сайта, доступы к FTP и 1С, состояние выгрузки
+.local/
+site/
+site-public/
+
+# Окружение и кэш
+.venv*/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+*.pid
+
+# Снимок каталога из 1С: собирается импортом (integration/), весит гигабайты и меняется каждые 15 минут
+preview/data.js
+preview/data.js.gz
+preview/assets/1c/
+preview/assets/catalog-details/
+catalog-decisions/snapshot.json
+
+# Материалы для заказчицы и коммерческие документы — не код проекта
+outputs/
+Для заказчика*/
+Мобильная версия*/
+*.zip
+КП-*.html
+смета-*.html
+Коммерческая_смета_*.pdf

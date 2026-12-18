@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-11-03",
+  "gilroy": {
+    "source": "https://www.tinkov.info/gilroy.html",
+    "download": "https://www.tinkov.info/downloads/Gilroy-FREE.zip",
+    "weights": [
+      300,
+      800
+    ],
+    "license": "Radomir Tinkov Free Font EULA, 2018-03-23; commercial and @font-face use permitted; original PDF retained."
+  },
+  "mirra": {
+    "source": "https://fonts.cdnfonts.com/css/mirra-auriolic",
+    "download": "https://fonts.cdnfonts.com/s/85652/mirra.woff",
+    "licenseReference": "https://fonts-online.ru/fonts/mirra-auriolic",
+    "authorReference": "https://www.behance.net/oxanatkach"
+  },
+  "files": [
+    {
+      "file": "Gilroy-Light.woff2",
+      "names": {
+        "0": "Copyright © 2016 by Radomir Tinkov. All rights reserved.",
+        "1": "Gilroy Light",
+        "2": "Regular",
+        "4": "Gilroy-Light",
+        "5": "Version 1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775",
+        "6": "Gilroy-Light",
+        "8": "Radomir Tinkov",
+        "9": "Radomir Tinkov",
+        "11": "www.tinkov.info"
+      },
+      "sha256": "7b8bbb6a6e3883504e48df44d4cf066e65791f3c6ba4eebb8e4e81562e7b9b1b",
+      "bytes": 27080
+    },
+    {
+      "file": "Gilroy-ExtraBold.woff2",
+      "names": {
+        "0": "Copyright © 2016 by Radomir Tinkov. All rights reserved.",
+        "1": "Gilroy ExtraBold",
+        "2": "Regular",
+        "4": "Gilroy-ExtraBold",
+        "5": "Version 1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775",
+        "6": "Gilroy-ExtraBold",
+        "8": "Radomir Tinkov",
+        "9": "Radomir Tinkov",
+        "11": "www.tinkov.info"
+      },
+      "sha256": "11b935ac227a7ae76cb8a734ac1c19b41a66ecac7b163c25227f999396fe6362",
+      "bytes": 26668
+    },
+    {
+      "file": "Mirra-Auriolic.woff2",
+      "names": {
+        "1": "Unnamed",
+        "2": "Regular",
+        "4": "Mirra-Regular",
+        "5": "Version 1.000",
+        "6": "Mirra-Regular",
+        "8": "HSE ART AND DESIGN",
+        "9": "Oxana Tkachenko"
+      },
+      "sha256": "6f160ec6ae6a7fce24f6e1563ffd03c99ca9ac5d2bf29bdb7a906bcf4d09e62d",
+      "bytes": 13628
+    }
+  ]
+}

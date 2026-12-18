@@ -1,0 +1,24 @@
+{
+  "pendant-13.jpeg": {
+    "source_sha256": "08c6c94af67055fab8c7c8cb40550964e5d49232f7bcc23a3f55504d09b83bb9"
+  },
+  "wedding-02.jpg": {
+    "source_sha256": "bab3ab448c5403c73ea98cb3406955593b8ab8f07fdc86c6a971453512e61b18"
+  },
+  "wedding-03.jpg": {
+    "source_sha256": "b27731922a99fe759b10e9e61b4808c91a419e2bfd3e246174958f8882e50c40"
+  },
+  "wedding-10.png": {
+    "source_sha256": "61ec542ec739eb1fe3242cf370c0921f1f1321c6d730d211bcdbde7ef3bbd001"
+  },
+  "wedding-11.jpg": {
+    "source_sha256": "04aef82103dd2a9ffced7d2f54c662f514514576e59b0cfea5a7a3872d4ba8af"
+  },
+  "wedding-14.jpg": {
+    "source_sha256": "57942b577e7487667119087b3a16553ccf16154fe2eb5ba1829a26ed849af03f"
+  },
+  "ring-08.jpg": {
+    "source_sha256": "7d8873061cd46c80fab2142375572ebeaeafb8ddadb01272c519f273af84098b",
+    "review": "Reviewed high-resolution mask, resized to matching thumbnail."
+  }
+}

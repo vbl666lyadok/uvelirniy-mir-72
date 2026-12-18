@@ -1,0 +1,10 @@
+[Unit]
+Description=Check 1C for a new catalog after boot and every 15 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitInactiveSec=15min
+Unit=um-catalog-ftp.service
+
+[Install]
+WantedBy=timers.target

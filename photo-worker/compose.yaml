@@ -1,0 +1,14 @@
+services:
+  photos:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./photo-policy.json:/app/photo-policy.json:ro
+      - ./masks:/app/masks:ro
+      - ../preview/assets/products:/data/originals:ro
+      - ../preview/assets/products-cutout:/data/cutouts
+      - photo-models:/models
+    cpus: 2
+    mem_limit: 4g
+volumes:
+  photo-models:

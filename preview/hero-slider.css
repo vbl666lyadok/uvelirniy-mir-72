@@ -1,0 +1,95 @@
+/* Слайдер баннеров на главной. Баннеры редактируются в /admin.
+   Формат как на прежнем сайте: фото во всю ширину, поверх — надпись, заголовок и кнопка. */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.hero-slider {
+  position: relative; overflow: hidden; isolation: isolate;
+  height: clamp(420px, 32.8vw, 640px);
+  background: #1d1b19; color: #fff;
+  container: hero / inline-size;
+}
+.hero-slider__track { position: absolute; inset: 0; touch-action: pan-y; }
+.hero-slide {
+  position: absolute; inset: 0; opacity: 0; visibility: hidden;
+  transition: opacity .8s var(--ease), visibility 0s linear .8s;
+}
+.hero-slide.is-active { opacity: 1; visibility: visible; z-index: 1; transition: opacity .8s var(--ease), visibility 0s; }
+.hero-slide__media, .hero-slide__media img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-slide__media img { object-fit: cover; object-position: var(--focus, 50%) 50%; }
+/* Мягкое затенение под текстом, чтобы надпись читалась на любом фото. */
+.hero-slide::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hero-slide--light.hero-slide--left::after { background: linear-gradient(90deg, rgba(10,10,10,.5) 0%, rgba(10,10,10,.22) 38%, rgba(10,10,10,0) 62%); }
+.hero-slide--light.hero-slide--right::after { background: linear-gradient(270deg, rgba(10,10,10,.5) 0%, rgba(10,10,10,.22) 38%, rgba(10,10,10,0) 62%); }
+.hero-slide--light.hero-slide--center::after { background: radial-gradient(ellipse 58% 70% at 50% 50%, rgba(10,10,10,.52), rgba(10,10,10,.12) 70%, rgba(10,10,10,0)); }
+.hero-slide--dark.hero-slide--left::after { background: linear-gradient(90deg, rgba(255,255,255,.62) 0%, rgba(255,255,255,.3) 38%, rgba(255,255,255,0) 62%); }
+.hero-slide--dark.hero-slide--right::after { background: linear-gradient(270deg, rgba(255,255,255,.62) 0%, rgba(255,255,255,.3) 38%, rgba(255,255,255,0) 62%); }
+.hero-slide--dark.hero-slide--center::after { background: radial-gradient(ellipse 52% 62% at 50% 50%, rgba(255,255,255,.55), rgba(255,255,255,0)); }
+
+.hero-slide__cover { position: absolute; inset: 0; z-index: 2; }
+.hero-slide__body { position: relative; z-index: 3; height: 100%; display: flex; align-items: center; pointer-events: none; }
+.hero-slide--center .hero-slide__body { justify-content: center; text-align: center; }
+.hero-slide--right .hero-slide__body { justify-content: flex-end; }
+.hero-slide__copy { display: grid; justify-items: start; gap: 16px; max-width: 600px; padding-block: 56px; }
+.hero-slide--center .hero-slide__copy { justify-items: center; }
+.hero-slide__copy a { pointer-events: auto; }
+.hero-slide__kicker { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
+.hero-slide__title {
+  margin: 0; font-family: var(--font-display); font-weight: 600;
+  font-size: clamp(42px, 4.7vw, 78px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance;
+}
+.hero-slide__text { margin: 0; max-width: 44ch; font-size: 16.5px; line-height: 1.6; }
+/* Кнопка в цветах сайта: белая на тёмном фото, чёрная на светлом. */
+.hero-slide__btn { margin-top: 12px; }
+.hero-slide--light .hero-slide__btn { background: var(--paper); color: var(--ink); }
+.hero-slide--light .hero-slide__btn:hover { background: rgba(255,255,255,.86); }
+.hero-slide--dark .hero-slide__btn { background: var(--ink); color: var(--paper); }
+.hero-slide--dark .hero-slide__btn:hover { background: #2b2b2b; }
+.hero-slide--light { color: #fff; }
+.hero-slide--light .hero-slide__title, .hero-slide--light .hero-slide__kicker, .hero-slide--light .hero-slide__text { text-shadow: 0 1px 18px rgba(0,0,0,.28); }
+.hero-slide--light .hero-slide__text { color: rgba(255,255,255,.92); }
+.hero-slide--dark { color: var(--ink); }
+.hero-slide--dark .hero-slide__text { color: var(--ink-2); }
+
+/* Управление: точки внизу по центру, стрелки по краям, пауза. */
+.hero-slider__dots { position: absolute; left: 50%; bottom: 18px; z-index: 5; display: flex; align-items: center; gap: 2px; transform: translateX(-50%); }
+.hero-slider__dot { width: 26px; height: 26px; display: grid; place-items: center; padding: 0; border: 0; background: none; cursor: pointer; }
+.hero-slider__dot::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.85); box-shadow: 0 0 0 1px rgba(0,0,0,.3); transition: transform var(--dur) var(--ease), background var(--dur) var(--ease); }
+.hero-slider__dot:hover::before { background: #fff; }
+.hero-slider__dot[aria-current="true"]::before { background: var(--ink); transform: scale(1.25); box-shadow: 0 0 0 1.5px #fff; }
+.hero-slider__arrow, .hero-slider__pause {
+  position: absolute; z-index: 5; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%;
+  background: rgba(255,255,255,.88); color: var(--ink); cursor: pointer; box-shadow: 0 0 0 1px rgba(0,0,0,.14);
+  transition: opacity var(--dur) var(--ease), background var(--dur) var(--ease);
+}
+.hero-slider__arrow { top: 50%; width: 48px; height: 48px; margin-top: -24px; opacity: 0; }
+.hero-slider__arrow svg { width: 18px; height: 18px; }
+.hero-slider__arrow--prev { left: 24px; }
+.hero-slider__arrow--prev svg { transform: scaleX(-1); }
+.hero-slider__arrow--next { right: 24px; }
+.hero-slider:hover .hero-slider__arrow, .hero-slider__arrow:focus-visible { opacity: 1; }
+.hero-slider__arrow:hover, .hero-slider__pause:hover { background: #fff; }
+.hero-slider__pause { right: 20px; bottom: 16px; width: 32px; height: 32px; background: rgba(255,255,255,.8); }
+.hero-slider__pause svg { width: 12px; height: 12px; }
+.hero-slider :focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 4px rgba(0,0,0,.35); }
+
+@media (max-width: 680px) {
+  .hero-slider { height: min(122vw, 560px); }
+}
+/* Узкий слайдер (телефон или превью в админке): текст внизу, затенение снизу вверх. */
+@container hero (max-width: 680px) {
+  .hero-slide__body { align-items: flex-end; }
+  .hero-slide--right .hero-slide__body { justify-content: flex-start; }
+  .hero-slide__copy { gap: 12px; padding-block: 0 64px; }
+  .hero-slide__kicker { font-size: 10.5px; letter-spacing: .18em; }
+  .hero-slide__title { font-size: clamp(32px, 9.4cqw, 44px); }
+  .hero-slide__text { font-size: 15px; }
+  .hero-slide__btn { margin-top: 6px; }
+  .hero-slide--light.hero-slide--left::after, .hero-slide--light.hero-slide--right::after, .hero-slide--light.hero-slide--center::after { background: linear-gradient(0deg, rgba(10,10,10,.62) 0%, rgba(10,10,10,.28) 42%, rgba(10,10,10,0) 70%); }
+  .hero-slide--dark.hero-slide--left::after, .hero-slide--dark.hero-slide--right::after, .hero-slide--dark.hero-slide--center::after { background: linear-gradient(0deg, rgba(255,255,255,.78) 0%, rgba(255,255,255,.4) 42%, rgba(255,255,255,0) 70%); }
+  .hero-slider__arrow { display: none; }
+  .hero-slider__dots { bottom: 14px; }
+  .hero-slider__pause { right: 12px; bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide, .hero-slide.is-active { transition: none; }
+}

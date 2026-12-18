@@ -1,0 +1,22 @@
+[Unit]
+Description=Jewelry CommerceML receiver (automatic full snapshots)
+After=network.target
+
+[Service]
+Type=simple
+User=um-exchange
+Group=um-exchange
+WorkingDirectory=/srv/uvelirniymir72
+ExecStart=/srv/uvelirniymir72/.venv-exchange/bin/python -m integration.exchange serve --credentials /etc/um-1c/credentials.json --data-dir /var/lib/um-1c --host 127.0.0.1 --port 8768 --auto-publish
+Restart=on-failure
+RestartSec=5
+UMask=0077
+StateDirectory=um-1c
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/um-1c
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,19 @@
+[Unit]
+Description=Synchronize the storefront with the complete 1C catalog on FTP
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=um-exchange
+Group=um-exchange
+WorkingDirectory=/srv/uvelirniymir72
+ExecStart=/srv/uvelirniymir72/.venv-exchange/bin/python -m integration.ftp_catalog --config /etc/um-catalog/ftp.json --cache /var/lib/um-catalog/ftp --state /var/lib/um-catalog --preview /srv/uvelirniymir72/preview
+TimeoutStartSec=infinity
+UMask=0077
+StateDirectory=um-catalog
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/um-catalog /srv/uvelirniymir72/preview

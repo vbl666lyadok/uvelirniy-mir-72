@@ -1,0 +1,4 @@
+-c requirements.lock
+rembg[cpu]==2.0.86
+Pillow==13.0.0
+numpy==2.5.4

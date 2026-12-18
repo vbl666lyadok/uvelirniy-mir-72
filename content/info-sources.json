@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-11-03",
+  "pages": {
+    "delivery.html": [
+      "https://uvelirniymir72.ru/help/delivery/"
+    ],
+    "payment.html": [
+      "https://uvelirniymir72.ru/help/payment/"
+    ],
+    "workshop.html": [
+      "https://uvelirniymir72.ru/services/yuvelirnaya-masterskaya/"
+    ],
+    "reviews.html": [
+      "https://uvelirniymir72.ru/company/reviews/"
+    ],
+    "salons.html": [
+      "https://uvelirniymir72.ru/company/salony/",
+      "https://uvelirniymir72.ru/contacts/",
+      "https://uvelirniymir72.ru/services/yuvelirnaya-masterskaya/"
+    ],
+    "promotions.html": [
+      "https://uvelirniymir72.ru/sale/"
+    ],
+    "certificates.html": [
+      "https://uvelirniymir72.ru/catalog/podarochnye_sertifikaty/465939/"
+    ],
+    "trade-in.html": [
+      "https://uvelirniymir72.ru/services/yuvelirnyy-obmen/",
+      "https://uvelirniymir72.ru/services/skupka-dragotsennykh-metallov/"
+    ],
+    "celebration.html": [
+      "https://uvelirniymir72.ru/sale/malenkaya_data_bolshoy_prazdnik/"
+    ],
+    "jewelry-spa.html": [
+      "https://uvelirniymir72.ru/sale/spa_dlya_ukrasheniy/"
+    ],
+    "about.html": [
+      "https://uvelirniymir72.ru/company/"
+    ],
+    "warranty.html": [
+      "https://uvelirniymir72.ru/help/warranty/",
+      "https://41.rospotrebnadzor.ru/content/na-chto-obratit-vnimanie-pri-vybore-yuvelirnyh-izdeliy",
+      "https://04.rospotrebnadzor.ru/index.php/consumer-information/faq/19012-18122023.html"
+    ],
+    "faq.html": [
+      "https://uvelirniymir72.ru/help/",
+      "https://uvelirniymir72.ru/help/delivery/",
+      "https://uvelirniymir72.ru/help/payment/"
+    ],
+    "legal.html": [
+      "https://uvelirniymir72.ru/contacts/"
+    ],
+    "privacy.html": [
+      "https://uvelirniymir72.ru/include/licenses_detail.php"
+    ],
+    "terms.html": [
+      "https://uvelirniymir72.ru/help/",
+      "https://uvelirniymir72.ru/help/delivery/"
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Сергей Майстренко",
+      "date": "2019-11-16",
+      "displayDate": "16 ноября 2019",
+      "topic": "О покупке серебряных ложек",
+      "quote": "Спасибо за обслуживание!",
+      "summary": "Покупатель благодарит сотрудников после покупки ложек из серебра."
+    },
+    {
+      "name": "Прекрасная девушка",
+      "topic": "О выборе серёг",
+      "quote": "Очень уютный салон!",
+      "summary": "Отмечает помощь консультантов салона на Республики в подборе серёг."
+    },
+    {
+      "name": "Прекрасная девушка",
+      "topic": "О внимании сотрудников",
+      "quote": "внимательный персонал",
+      "summary": "Благодарит команду после получения выбранных серёжек."
+    },
+    {
+      "name": "Прекрасная девушка",
+      "topic": "О знакомстве с салоном",
+      "quote": "Были рады знакомству",
+      "summary": "Высоко оценивает обслуживание и впечатление от визита."
+    },
+    {
+      "name": "Прекрасная девушка",
+      "topic": "О покупке серёг",
+      "quote": "Очень довольны!",
+      "summary": "Делится радостью от приобретения украшений, которые выбирали заранее."
+    },
+    {
+      "name": "Milky Way",
+      "topic": "О помощи с выбором",
+      "quote": "Вы — супер!",
+      "summary": "Благодарит консультанта Анну за увлечённый рассказ и помощь."
+    },
+    {
+      "name": "Владимир",
+      "date": "2020-08-14",
+      "displayDate": "14 августа 2020",
+      "topic": "О работе консультанта",
+      "quote": "теперь — только к вам!",
+      "summary": "Отмечает профессионализм Анны и её любовь к своей работе."
+    }
+  ],
+  "notes": "Only customer-facing facts were migrated. Reviews use short quotations and summaries; dates appear only when supplied by the original. No external scripts or unrelated page content were imported. Added promotions, certificates, Trade-in, service programmes and customer information. Expired seasonal offers were excluded. Retail and distance returns are distinguished using Rospotrebnadzor guidance. Certificate selection creates a contact draft, not a paid order. Trade-in calculator is indicative and limited to 70% of the purchase price."
+}

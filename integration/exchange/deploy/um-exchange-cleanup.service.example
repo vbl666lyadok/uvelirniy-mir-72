@@ -1,0 +1,14 @@
+[Unit]
+Description=Remove expired transport sessions, keep model state and public photos
+
+[Service]
+Type=oneshot
+User=um-exchange
+Group=um-exchange
+WorkingDirectory=/srv/uvelirniymir72
+ExecStart=/srv/uvelirniymir72/.venv-exchange/bin/python -m integration.exchange cleanup --data-dir /var/lib/um-1c
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/um-1c

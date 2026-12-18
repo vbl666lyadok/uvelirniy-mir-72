@@ -1,0 +1,1047 @@
+{
+  "description": "Remove backgrounds only on reviewed product-only photographs. Packaging, people, interiors, diagrams and unclassified new imports retain their original background.",
+  "keep_original": [
+    "wedding-02.jpg",
+    "wedding-03.jpg",
+    "earrings-14-3.jpg",
+    "necklace-08-2.jpg",
+    "wedding-11-2.jpg",
+    "wedding-11-3.jpg"
+  ],
+  "product_photos": [
+    "bracelet-01-1.jpeg",
+    "bracelet-01.jpeg",
+    "bracelet-02-1.jpeg",
+    "bracelet-02.jpeg",
+    "bracelet-03-1.jpeg",
+    "bracelet-03.jpeg",
+    "bracelet-04-1.jpeg",
+    "bracelet-04.jpeg",
+    "bracelet-05.jpeg",
+    "bracelet-06.jpg",
+    "bracelet-07-1.jpg",
+    "bracelet-07.jpg",
+    "bracelet-08-1.jpeg",
+    "bracelet-08.jpeg",
+    "bracelet-09.jpg",
+    "bracelet-10-1.jpg",
+    "bracelet-10.jpg",
+    "bracelet-11-1.jpg",
+    "bracelet-11.jpg",
+    "bracelet-12-1.jpg",
+    "bracelet-12.jpg",
+    "bracelet-13-1.jpg",
+    "bracelet-13.jpg",
+    "bracelet-14-1.jpeg",
+    "bracelet-14.jpeg",
+    "chain-01-1.png",
+    "chain-01.png",
+    "chain-02-1.png",
+    "chain-02.png",
+    "chain-03-1.png",
+    "chain-03.png",
+    "chain-04-1.png",
+    "chain-04.png",
+    "chain-05-1.png",
+    "chain-05.png",
+    "chain-06-1.png",
+    "chain-06.png",
+    "chain-07-1.png",
+    "chain-07.png",
+    "chain-08-1.png",
+    "chain-08.png",
+    "chain-09-1.png",
+    "chain-09.png",
+    "chain-10-1.png",
+    "chain-10.png",
+    "chain-11-1.jpg",
+    "chain-11.jpg",
+    "chain-12.jpg",
+    "chain-13-1.jpg",
+    "chain-13.jpg",
+    "chain-14.jpg",
+    "earrings-01.jpg",
+    "earrings-02.jpg",
+    "earrings-03.jpg",
+    "earrings-04.jpg",
+    "earrings-05-1.jpeg",
+    "earrings-05.jpeg",
+    "earrings-06-1.jpeg",
+    "earrings-06.jpeg",
+    "earrings-07-1.jpeg",
+    "earrings-07.jpeg",
+    "earrings-08.jpeg",
+    "earrings-09-1.jpeg",
+    "earrings-09.jpeg",
+    "earrings-10.png",
+    "earrings-11.png",
+    "earrings-12-1.jpeg",
+    "earrings-12.jpeg",
+    "earrings-13-1.png",
+    "earrings-13.png",
+    "earrings-14-1.jpeg",
+    "earrings-14-2.jpeg",
+    "earrings-14.jpeg",
+    "necklace-01.jpeg",
+    "necklace-02.jpeg",
+    "necklace-03-1.png",
+    "necklace-03.png",
+    "necklace-04.jpeg",
+    "necklace-05-1.jpeg",
+    "necklace-05.jpeg",
+    "necklace-06.jpg",
+    "necklace-07.jpg",
+    "necklace-08-1.jpeg",
+    "necklace-08-3.jpeg",
+    "necklace-08.jpeg",
+    "necklace-09-1.jpeg",
+    "necklace-09.jpeg",
+    "necklace-10-1.jpg",
+    "necklace-10.jpg",
+    "necklace-11-1.png",
+    "necklace-11-2.jpg",
+    "necklace-11-3.jpg",
+    "necklace-11.png",
+    "necklace-12-1.jpg",
+    "necklace-12.jpg",
+    "necklace-13-1.jpg",
+    "necklace-13.jpg",
+    "necklace-14-1.jpeg",
+    "necklace-14.jpeg",
+    "pendant-01-1.jpg",
+    "pendant-01.jpg",
+    "pendant-02-1.jpg",
+    "pendant-02.jpg",
+    "pendant-03-1.jpg",
+    "pendant-03.jpg",
+    "pendant-04-1.jpeg",
+    "pendant-04.jpeg",
+    "pendant-05-1.jpeg",
+    "pendant-05.jpeg",
+    "pendant-06-1.jpg",
+    "pendant-06.jpg",
+    "pendant-07.jpeg",
+    "pendant-08-1.png",
+    "pendant-08.png",
+    "pendant-09.jpeg",
+    "pendant-10-1.jpeg",
+    "pendant-10.jpeg",
+    "pendant-11-1.jpg",
+    "pendant-11.jpg",
+    "pendant-12-1.jpg",
+    "pendant-12.jpg",
+    "pendant-13-1.jpeg",
+    "pendant-13.jpeg",
+    "pendant-14-1.jpeg",
+    "pendant-14.jpeg",
+    "ring-01.jpeg",
+    "ring-02.jpeg",
+    "ring-03.jpeg",
+    "ring-04.jpeg",
+    "ring-05.jpg",
+    "ring-06-1.jpeg",
+    "ring-06.jpeg",
+    "ring-07.jpeg",
+    "ring-08-1.jpg",
+    "ring-08.jpg",
+    "ring-09-1.jpeg",
+    "ring-09.jpeg",
+    "ring-10-1.jpeg",
+    "ring-10.jpeg",
+    "ring-11-1.jpeg",
+    "ring-11.jpeg",
+    "ring-12.jpeg",
+    "ring-13-1.jpeg",
+    "ring-13.jpeg",
+    "ring-14-1.jpeg",
+    "ring-14-2.jpeg",
+    "ring-14-3.jpeg",
+    "ring-14.jpeg",
+    "wedding-01-1.jpg",
+    "wedding-01.jpg",
+    "wedding-04-1.png",
+    "wedding-04.png",
+    "wedding-05-1.png",
+    "wedding-05.PNG",
+    "wedding-06-1.png",
+    "wedding-06.PNG",
+    "wedding-07-1.png",
+    "wedding-07.PNG",
+    "wedding-08-1.png",
+    "wedding-08.PNG",
+    "wedding-09-1.png",
+    "wedding-09.PNG",
+    "wedding-10-1.png",
+    "wedding-10.png",
+    "wedding-11-1.jpg",
+    "wedding-11.jpg",
+    "wedding-12-1.jpeg",
+    "wedding-12.JPEG",
+    "wedding-13-1.jpg",
+    "wedding-13.JPG",
+    "wedding-14-1.jpg",
+    "wedding-14.jpg"
+  ],
+  "require_review": true,
+  "approved_cutouts": {
+    "bracelet-01.jpeg": {
+      "signature": "a7784997f35dc81ea60ab0de8a7dfdd508fb2a4bbe97309cbc3b5af2a4d3daf4",
+      "output_sha256": "c0bd3347989f58f19a6893b452c3125f85c4698a69afe1a4c077300366a5354a",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-02.jpeg": {
+      "signature": "f8347b150b6f6e818b3d2946a51cbb006f9fd1b08f9e74856c6de131a57c7d29",
+      "output_sha256": "2c53037651c7f4d8c3cdd79a078a3660e718bcf125b8c30a18b7192618bc2db2",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-03.jpeg": {
+      "signature": "cb9aebaf1b43d759736818d56bac7439453a13a62a80cd9f94fdab0803e489ff",
+      "output_sha256": "b0b79be98d9b953fae540f01cd2998dec45aa20110a515cf5e2a7df649e78a2a",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-04.jpeg": {
+      "signature": "084a56fa022c16d7aae5899095aefc4c016aae9fcb10e0de9a37a7a1913cd329",
+      "output_sha256": "7e42bef48acc15d54454898a3497a609d99b4add4104ec7d8908bce87b9d2f62",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-05.jpeg": {
+      "signature": "7fa698d5977215baff724813b986cffe5338e53f530aeb63325572910ec1ab7a",
+      "output_sha256": "b9053789b85cddb10c99d7d5ec59da243e1bf6435a12c5d47adb80fb453153bc",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-06.jpg": {
+      "signature": "9f5a5bebb2f874f3374bea13b4c101bb4e149f4bd147c3faec7b4cd5e3009203",
+      "output_sha256": "d178213fe7db08f39a500fcd172841f30a0b3c34959c60f489a6fcb4d6ca5fdc",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-07.jpg": {
+      "signature": "4b046d436b16504fdc826ca990f6da6cfea5145e706173bc85c4e3a92c28ab86",
+      "output_sha256": "08cbcabf191ff5740ef7309ba576f2b3cd9472d2590af4b3c640377f12ef1234",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-08.jpeg": {
+      "signature": "609cbdf33d9b99d68d318fb254e1c9eeedaaa682def96f387197ad7e0aefc74c",
+      "output_sha256": "dbc1f9111fbbb3daca5079d418d814e8aa21d142b42fc73204d3aff1e6ab5731",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-09.jpg": {
+      "signature": "3bb0de412aff9444a8d74c1fadd25564aeaaee3a8da31da8e821506a4bb3b0ea",
+      "output_sha256": "1c6b150b6e2a79d74b23f9187a53c74dbbcbe4caafc45ee718fd186a899e87aa",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-10.jpg": {
+      "signature": "3a1ecfd183f59cc2a799746c16726442da2fa15a4df3ec5986c899d09e128fa5",
+      "output_sha256": "4e2b392cd82406a89cd1b84e3f4399989560178ff02cadee92bf3226fa52aadc",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-11.jpg": {
+      "signature": "e9b6f4516b4bd945e220bf722fdebbcbe7cc68ea957638b97e98c57c5d124d1b",
+      "output_sha256": "d80087b62459c2e72c74b0c1e996de9885cdc5bbd9aad19fc437d912c3dee1ca",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-12.jpg": {
+      "signature": "0d0e87eca313642971b8696de7941ed588f4e3b21eca936ca00644d993cfd12e",
+      "output_sha256": "022d30898bd585027c18e6aece5ec6646467cd7352e22fd660005598e233ee57",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-13.jpg": {
+      "signature": "bbae8b0865a87ad93f30448acdd69532e482e5b3825335d9616edd2d1d7b216a",
+      "output_sha256": "6eb1a1323e3577011f59f45ff7a5a048d321778347ac76bd8857c97495c36933",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-14.jpeg": {
+      "signature": "83255017af28171f519ef8b13aa79824a1b11963d532b7efc0d70b941319556c",
+      "output_sha256": "0ab81f74bac72085517a0c0151f293cea9ad018fddcf2b80c292b05a64a7ad1e",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-01.png": {
+      "signature": "6768c66ac25fb51429382946596894e2ba7fc93f35d8c856c341c20fc8340848",
+      "output_sha256": "37d71e0763ea082dea142420deb924793c863d27ffbfe6338a0eb2a89e81fb38",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-02.png": {
+      "signature": "6768c66ac25fb51429382946596894e2ba7fc93f35d8c856c341c20fc8340848",
+      "output_sha256": "37d71e0763ea082dea142420deb924793c863d27ffbfe6338a0eb2a89e81fb38",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-03.png": {
+      "signature": "6768c66ac25fb51429382946596894e2ba7fc93f35d8c856c341c20fc8340848",
+      "output_sha256": "37d71e0763ea082dea142420deb924793c863d27ffbfe6338a0eb2a89e81fb38",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-04.png": {
+      "signature": "4fcafc105eb04c7551b9aaf65d68b712bb3657b99229fb64351c0091f7697d53",
+      "output_sha256": "4288d828f7ca3301f747c17a67d05fa01c88b8a3420b895012e64ccbb60658b8",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-05.png": {
+      "signature": "c3ba5d219d433ba9a5f117275cc6657a7d41df2b79f1f1320391d0f5231dfc31",
+      "output_sha256": "4ff1b45494d8c6e0606d3b12164316aad50dcb7e3ba11a2e3023a9e43c9d69da",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-06.png": {
+      "signature": "2097c2fbd5a8f306dbbe17688012a2734515c4a763685fcaf29da9b87dbec4eb",
+      "output_sha256": "dedc8c4b48faa36bd01270a1b8cccd8ef4a47a84822fecf1c7b69922ef89f1d6",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-07.png": {
+      "signature": "6768c66ac25fb51429382946596894e2ba7fc93f35d8c856c341c20fc8340848",
+      "output_sha256": "37d71e0763ea082dea142420deb924793c863d27ffbfe6338a0eb2a89e81fb38",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-08.png": {
+      "signature": "4fcafc105eb04c7551b9aaf65d68b712bb3657b99229fb64351c0091f7697d53",
+      "output_sha256": "4288d828f7ca3301f747c17a67d05fa01c88b8a3420b895012e64ccbb60658b8",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-09.png": {
+      "signature": "c2965d4854ea282e8827ee29ac7be6caae51f53ade3eb507b25fae887e9d4f08",
+      "output_sha256": "9003a44f23839ba524307a6e2e359eeb233988dffdaf4b5de3ea9419eabcf4da",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-10.png": {
+      "signature": "c3ba5d219d433ba9a5f117275cc6657a7d41df2b79f1f1320391d0f5231dfc31",
+      "output_sha256": "4ff1b45494d8c6e0606d3b12164316aad50dcb7e3ba11a2e3023a9e43c9d69da",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-11.jpg": {
+      "signature": "2b07b10e3d6b7d9c5d0e2fb8f596c5e3666aa111094de73eb96a4e8734d73546",
+      "output_sha256": "e394349c3a559b630fe03aff4a4305bfd56e1c17924fc8a09efdaf080f71968d",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-12.jpg": {
+      "signature": "f1eb57e16a5672ba4d3a0dfdef977e544c4c397ff3269640effb26ff0fa55c2d",
+      "output_sha256": "30495fc90bacabd1f13069edf72942a33a48174ec09b4d75d788e1d90aa95cd7",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-13.jpg": {
+      "signature": "6d16223f3fde905abdea8cc6b05471642e926bb0bc18bdf237a0be1eebe3bb09",
+      "output_sha256": "37d6e61ca2b19f65b0d47b6bc8ca20a7e1228461ee6ab623fc728c170758d820",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-14.jpg": {
+      "signature": "07355405fa58055eb13159dd9a692d911914892ab9ce26a268c9aa01e0c1e0ec",
+      "output_sha256": "134ec75d1fda5dc36cdda3fb797ad2b053a84ac23868c0b8a940fc12c32c4f22",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-01.jpg": {
+      "signature": "3903b03f06bba487be7f6b2903f698e7020d2ad75a9ff9038dbedae453137b2c",
+      "output_sha256": "39d0d1d443d219db5fe9b217785908e2ae14b33d76d4231d56ce3efe3d0ea47a",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-02.jpg": {
+      "signature": "01b8ed60aae9a02cf1b7edb5d20bd6cb511552e0ea84d076473cc5141eed08b9",
+      "output_sha256": "2bc0070874e67e4d08162f824ef2c1a7253a2c0327cb17e31f5f5a04caf5afbb",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-03.jpg": {
+      "signature": "e25befd9e2ce85a2f1e0a926cb462044e4f42a90985151c7d6861d40d7ce1910",
+      "output_sha256": "ce6ddb99b49212aca467dde4a355820f6e20e7626832b46534e120e3b4399373",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-04.jpg": {
+      "signature": "904650339c445af8f5eb46d1d9470b016db810bbc02cc8a7ece427d8abff8987",
+      "output_sha256": "30a8eeeb5079e2c970de6aee28d4c95257d367b315a050d13ef3bc4421711a66",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-05.jpeg": {
+      "signature": "b7773ae8372d67b9b07cb6407f7e612c1b6e88ea98a04c28847f6a55e40b8f6b",
+      "output_sha256": "742f61a067c91bb3f7cfdead8c15f75ab9a61ca9ce008d7cc66fb1cae333e2c5",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-06.jpeg": {
+      "signature": "ab945ca5bce415a76e2dff7d97735fc9c7a05d4319bd8249c9d687f0dcff04ae",
+      "output_sha256": "3f83a14e4fdd2def2b7d805af03f10ee065a153262bfb418d819fbe804979c89",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-07.jpeg": {
+      "signature": "4ef6b86deec7355768e383846a1846ca385a2b343c2f62d96b95c9317211ed56",
+      "output_sha256": "1ba940ed2b5250be8b0a0410076577524ccd529006bd583acc60a79b71ab36fd",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-08.jpeg": {
+      "signature": "e0ffc4554d8794bc10464fd03a2efe1c2227c06329b30fd872370a765658e68d",
+      "output_sha256": "1b8d1bd28760657e04f697b90ffe891e2fc40c36f80dfb8d860cc09a27695a75",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-09.jpeg": {
+      "signature": "e51ac99a9e14cdefaabcea60b2c6ea93417be374429f11df1d7ec48c1aa416ce",
+      "output_sha256": "fc7303722adb4f8e57630318ddc07e2e2bfed0085935cb836227323d086a3816",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-10.png": {
+      "signature": "eef0d0a9182fae0f7484b896815f739ed220a4f3a2f35121b52e71b636e49906",
+      "output_sha256": "5840c59b836a43a88c40da5a39f3e3572317202939783b6ac62ba7f111c024d0",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-11.png": {
+      "signature": "9a32a774f91989eddfffc1621217919449b37fa28261b84521e95805f7728eb8",
+      "output_sha256": "789c173f73c139c49e41ecf560a0043b35a0dca0e21bccd88b6f47437e956f8f",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-12.jpeg": {
+      "signature": "6be00e1112cf3016f3a4d569328e008b5c2fa23cf3daebc6de221d619e082c18",
+      "output_sha256": "56fc54c6aa3aafdd005dcc7b6898565927e6184cc613c37e014a54b31c21bfd1",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-13.png": {
+      "signature": "917813f09d4714a28881ecb3e14888c14d4656342583ed8f30df0196c96a2914",
+      "output_sha256": "5b5275e00c0a32be9d8fcbebb317d2e9bbb4d631cf84f7831466fe4b057ed505",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-14.jpeg": {
+      "signature": "1f8a5e2d3590538338066a0b806e488953607f527abe4405d3d3f667b3e0b893",
+      "output_sha256": "d1fb11418db27972a1dcf88194d2431abf2fa16e4f576091df843239f6e92abc",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-01.jpeg": {
+      "signature": "0ced7647f5e1ee4a79fbc1550573155cb83103f57cc227a9742de9b5248a1952",
+      "output_sha256": "bee93ef0295826c5a325d34ec2791ccf00d9179456ea71877eebcf5895d2531f",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-02.jpeg": {
+      "signature": "2e49e784c0407dfc0e797f1d16c2afd2cd4c6590555ed003ff713b55d2b9eff5",
+      "output_sha256": "1f7694c44fa31fa353d8904bfd781c18ee4dfdc4864d6b90176e746f433f6b74",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-03.png": {
+      "signature": "508e9383633b0c07dd838b54001c6d34bfadee71018bf22ab2b6c59b87415284",
+      "output_sha256": "5ca6ab4fd2fed0791a1ea1f543d4770201067624b2d088051ee2b3d781273cb0",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-04.jpeg": {
+      "signature": "d4ed4c7a5b177599671344c05255bbd366108db3a3dcb3b402cd7daade3f88a0",
+      "output_sha256": "0e8904c448dabb8732adb0bd6801879748cc599e5eaf6670e5f279932563a770",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-05.jpeg": {
+      "signature": "41855e45c4f3f2bb8ad72f25e000396d7cf2967e0e7e4467687780291087d891",
+      "output_sha256": "ac8db8e5bc9c3bf740c528c4020d183febe0af6969357c93d5a84c67067ce2de",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-06.jpg": {
+      "signature": "c4b77a456d83cb5c3519b9f12136d3236aded2a078e77b4c63a9c9998c9951f8",
+      "output_sha256": "0a506acc67953bb92fb398f76779499fac85267ac312ef80f10c9aa085344e2f",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-07.jpg": {
+      "signature": "e6bd80971223a61955719cddce5f90d1a4cd2bc84df9e08342704ff1c75659b9",
+      "output_sha256": "3aaef7de409f6dd17ee1ecd877b6cc55b78cd382f7f777c6037e3c1fb78f4c11",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-08.jpeg": {
+      "signature": "e148a50c1f58dfe1fb624a20f1eedff93fcbc487fb3e732c1dd4986565736177",
+      "output_sha256": "be965dfbd00a1ca2b473a0c36f8c58d3092baf9ec4db6ff5cf9e435672acb106",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-09.jpeg": {
+      "signature": "739de74fe7eaea0d900836ae099aa3de81ded2a8ff59dd8da7788eddc8047e2b",
+      "output_sha256": "b1ca9a732c3d1b59a98fdc76388cfc84bf9c02a433b2f51ae6f36403fb41d646",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-10.jpg": {
+      "signature": "f3ed0c7255a0dcfb3d5a3c5d9f3bdf988ddb4d5bfe50057296d8f1516418dea1",
+      "output_sha256": "07cbf4a66b6190ffe759b40cbfdf4dfa9bb4e092a7154b049aa325176e1589cf",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-11.png": {
+      "signature": "843f8ffe73083bb38dcb8cf62e736e63c1c4024ee7c4ec59ae85eaaf0a6255e4",
+      "output_sha256": "4d3b0fabd3c630a1304873d6e78256dea57863051c435204f3ff0f0339b4d27a",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-12.jpg": {
+      "signature": "eba31200215636b212e270cd8ebd609ad8aebfbd4f9c79017f7782f8f492c2b0",
+      "output_sha256": "1ae9fe8f5d2ef56c8f81c75c58c21ca77d733784628c0bcd95b78c74a8a52482",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-13.jpg": {
+      "signature": "4d520783b19c5fc3fac841d8a4e240ebc44ac651d883bf69acfabf4f310517a5",
+      "output_sha256": "1f08d9970229c17bce89bdb32daf076827e0a1cd6e1c20718ea225f9c0ae8fd2",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-14.jpeg": {
+      "signature": "1a8110cd263c178e516d7f0817f9704961217c8e98588517bc6a6e01bb1a8d53",
+      "output_sha256": "c972885d62c37882532e6409c3429e6b943efc2a1524ab1f35a6d58c2e9e7bc8",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-01.jpg": {
+      "signature": "b1399d45316ec2c1db6591573fb26ab961e9939781898dd201b8b70c6f420034",
+      "output_sha256": "9053228324df4fdcca3ce1f831d05edd9b0f1b78559c49314f18e1fee88382f7",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-02.jpg": {
+      "signature": "6ea51379ac68f015a377c9df5746b0167247a401d4f4fcbc34d4ee8e8db321e0",
+      "output_sha256": "56b30f2ccda17b0cd5fbf74c1265ff4feccfaeb5630b91511e46c340a55b3844",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-03.jpg": {
+      "signature": "5315dd1ae07b2280b0377f4d5115336361bde876f6ad645d567ed79216735df4",
+      "output_sha256": "3e41b061fd0bfc9ab22f4d3b4e639ccb051cdd8f49896e30a1a18f76a2c2129c",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-04.jpeg": {
+      "signature": "b694de0059cd997043c5a9ae0b2bbbbf077bb34919c6074011ec2216ae19f591",
+      "output_sha256": "b4af8c5faff85ffbd9f5a14e7d02ae89df53b8ca589480937fbeaa7a10de44ef",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-05.jpeg": {
+      "signature": "d2be7b1b35a89cf1bcb2b4f0350cacb9bf4112ef86bba19a8899054f95b94abc",
+      "output_sha256": "e87ef22154228fdc384c3427bcb5f9d3e27313954c54dfad3f8e5b1d20c4c814",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-06.jpg": {
+      "signature": "7e984ace0f83b0feb5217e27f474243180f2292bcd923732fd2cbbbb1b16e40a",
+      "output_sha256": "c5617cd5275c21bf4ac073baaac2f544aca208a89c3f94c79f5034c62c427479",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-07.jpeg": {
+      "signature": "3a63e2d741fca1ccd1ad7980f3c438a07067e22ca96dede3047a963657511f07",
+      "output_sha256": "cd7f688b051aca156faba87316977f2cc12619f8b2d39f72594b7f9d16992406",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-08.png": {
+      "signature": "e272f446ba155f93641b14753e7728512ba5674aa9a621420be8700ab4f14962",
+      "output_sha256": "f58e622f9df8cd7709151f1f7784c439457aa77990a418b444a5da655f52afe9",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-09.jpeg": {
+      "signature": "6966f0b50c4f0b5fed4f45e86122ebee630d3a9ee4a5570ae9514152d09e92ca",
+      "output_sha256": "bc0e098f74448b328365d358874d28a7f452b97e297b7c7a241376f6e707bcfc",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-10.jpeg": {
+      "signature": "ce7d7fff9575a336ac7927f42217e6812bf50aae9a0b6d4c7256996782195859",
+      "output_sha256": "ba65a40bb77eee7e3a8b7c40d3e9b950f7777158375b6102e1f6b02a75b49a22",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-11.jpg": {
+      "signature": "39e0658ee5ef20fb1e083f3d09288adc4e7034f34209c7daebad7a2f6bccee35",
+      "output_sha256": "3521fc157b426c4e8e3b703fe7909c4839d97c23718daac6d846109f060a5453",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-12.jpg": {
+      "signature": "4ef5be76c99b0375dc0ac7a4385e16e975ce85aee9be68c49070440886feb09b",
+      "output_sha256": "1f8649c8b48f1374661f2ac079f4fdbf990cec7c8603860d86762cbee20daff7",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-13.jpeg": {
+      "signature": "380c0e46996f37f231c7fb8686bca99e0e14f52d20aed028389e00e41d1565d9",
+      "output_sha256": "91266d3fbfc1250fb623fecc6e3180b2d323ecd4fc0c159413f75827c1f18c74",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-14.jpeg": {
+      "signature": "3a05e5e81bae9e9278ddb44f2afcca8eb97023a4dd84afe5b8b43befbaee2de9",
+      "output_sha256": "c386c49ed0e03193d29b6d9cae1d9cbe073391dd6374213ad42e70d683306fc6",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-01.jpeg": {
+      "signature": "9fa488f378f7c7617b989efbb5115663aaa6d72d3b340275f5914ed4b0602041",
+      "output_sha256": "907bb0ad69640bda68148a6c607c4a7503a378d77061d963006873eeceb0b71f",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-02.jpeg": {
+      "signature": "b368cff9c76716b5d6360fb6b934f48140b5d7450b54efd39519826119514c5c",
+      "output_sha256": "2c8f262694758fe6e3f9c1730536dc93a90ed4304414bfe6f78153ec2bb7081c",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-03.jpeg": {
+      "signature": "993c0f121b02dd5cfab67879b9c92515c73fab39c470ad5efee57d908bf946da",
+      "output_sha256": "2b5560a66d628b7906d67e361b074224546897fc67d6ad4820a42af49fc141f5",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-04.jpeg": {
+      "signature": "ff876c821bed0a58c740259aed28b3c2de27f93b08b25534c509c4583c82890a",
+      "output_sha256": "1c3ad3d0c6868723af9f8a162883cf1e5e8035ec59775d601b5084dad1de06fb",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-05.jpg": {
+      "signature": "063be8c9b6abc0fff75ecfe9110733e40247843a4e7eb97e711ae874751cf0c1",
+      "output_sha256": "ca8eb9ec764367dfc824b16518c07b82927a8f82faf9774045e4e9a730913906",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-06.jpeg": {
+      "signature": "a11362cda375ac2ccb8162295578429f754eb79189d5941dff1629df3404b5fd",
+      "output_sha256": "79b24e5b54278ba672c02da559b0cdeba655b20d815b1865b66edd6a8b78c439",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-07.jpeg": {
+      "signature": "5ff51d5a867b323cd6cd51c7f1994a657ae9c0cb619501b0f9ea975299321f6f",
+      "output_sha256": "cd1376d4ce28bf6335b21dc4bd130bad422abc29ca9a07d94e9072ad36b1750b",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-08.jpg": {
+      "signature": "794eb8e7e005713d2512dd504fba8c1c5b3a701e40a3de82e93debe46c46b9ed",
+      "output_sha256": "de7505ab90ed622fd31e0a3909a41833dd6e51ba98ef244ea3f6e41d24ac18b4",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-09.jpeg": {
+      "signature": "0cbd030fa76651d325ba052a55bd86592f0bc9da565d4911afeb2027c15274e9",
+      "output_sha256": "0f3da020e7f9d72498090a092f4b20ec32767c7c63b452a27e385797a6288313",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-10.jpeg": {
+      "signature": "6b7b44ecf510785b31454eb053bb3dcfae26f2e3fb9c9d038c161a94d4b01435",
+      "output_sha256": "1fd76c0d30dc9e95f3ab49d730015ebc5759abb610462b9bc02b725e9274eab7",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-11.jpeg": {
+      "signature": "684c4ebd106c8f90b5f0d284f7e5c9c1206e15164c645c5bdafdcee6b28a6d67",
+      "output_sha256": "2a14b871d92de07611d6b45f6eebbd8f2ab3adc8cb44718b940566b97f6327d4",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-12.jpeg": {
+      "signature": "5ff51d5a867b323cd6cd51c7f1994a657ae9c0cb619501b0f9ea975299321f6f",
+      "output_sha256": "cd1376d4ce28bf6335b21dc4bd130bad422abc29ca9a07d94e9072ad36b1750b",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-13.jpeg": {
+      "signature": "ccd424989f4369567951033104bbe223e72494de5041c7eb451caad561be7057",
+      "output_sha256": "02f5ae60b4fc6572f566de27a8d74fb5ec0884e786449d187deb6ff8f089cc73",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-14.jpeg": {
+      "signature": "2682b3855c9f48010725a9942e782bfbedf31db4dee6cea75c49670c5a6029ea",
+      "output_sha256": "0ee0f720f68cd9e956e553e2e79226ebcd8402b07a8ab8f11ad16639438010de",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-01.jpg": {
+      "signature": "88b485a06d0c216c4e7e1176520b44ce6f3be154ab5c0369dbf220edf73df5ab",
+      "output_sha256": "9d29276593d89e6ffcf0c3af4d50f6ef0d4f04fd0a560259e0877c6aa0f3cd01",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-04.png": {
+      "signature": "5a29b8c641456f4cf74a739db18f5391b44bd2d73edf9aeb73f11bc96321f428",
+      "output_sha256": "36dcb4392db0b3c6fd76a431ddb3ba9ebab133ba3690725d733ed3039e5b8801",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-05.PNG": {
+      "signature": "94347c3822f21ff1c27807a94632ba2898bff50a1a9d9adfee04e802c533893d",
+      "output_sha256": "71b32188f9d1e8a74c5ac83a93af7e1df445e50cc697e1be1d150358f0c98cdc",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-06.PNG": {
+      "signature": "b3e26d1b2fdd280968ccf1b7069e3dcb708549495bdfe0aa8ac83fc8500a3a83",
+      "output_sha256": "6d7a7afd253b3a4e8c3eef64065b1df60b672dcf9c13a47404f96826340fc2cf",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-07.PNG": {
+      "signature": "e13928104e73f87c1ff6a0e428cec846545534852d569f85992194f7d2edc772",
+      "output_sha256": "cb454fa84e2ff1c10b4e0112aeff24b11cd28843b721a683930942ad7a6da4fa",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-08.PNG": {
+      "signature": "71cb3caf8a344526ab3759db811154c4570bce63e5d1179b441d4ea6bd7c0e71",
+      "output_sha256": "122f048103e638742bbe5fc79d95a69175fff940eebc1407b2d274728edd0db3",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-09.PNG": {
+      "signature": "6b614517793bbad66c96b8742426b859a35158277595b8a8b787759fe2ee019c",
+      "output_sha256": "32f7dd1ce39a83b073c9a184ecb10f835818e1158a644fe496c4aea77c63d830",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-10.png": {
+      "signature": "df8e8143caf6330504f4dab489c62282581c67fc9777407133b1cd8840219368",
+      "output_sha256": "eff80c4136bcb79cbf2f3198df4078cc5476a08cb46880b0d49376ecda52e2cd",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-11.jpg": {
+      "signature": "d8484a24b633c6d622d48133bb8f07827e639bf0d47888692cc158b07805b1d6",
+      "output_sha256": "1f8bf29edccb865fb46b83127d789555a75aa04ad9b7f30afaa0598c8eefdfc8",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-12.JPEG": {
+      "signature": "3433e67c4005b6577dd0298b46feba421f5292e80308d98b93278c23ea7fc04d",
+      "output_sha256": "1962fedf46a7f6a15a85771e7be570cf2fb6327577ffdb258766ad04184a81df",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-13.JPG": {
+      "signature": "57290a68d3bdfb19b68385413add827160c10010a450020091b8f37312a15acc",
+      "output_sha256": "fa68df828fba6f52d37a2b261f17ef5a88c718d776c17ab4e911020c2e38d12b",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-14.jpg": {
+      "signature": "e02606dd6b8bf5bcb1ce850566ec3d4411e14c95722865868a0d7d6e525d5f0a",
+      "output_sha256": "d6de78d10499d5c312d9c1aad85897b8825a0944ee6e8b7001d0463ebe7ddca6",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-01-1.jpeg": {
+      "signature": "8d0dd54455114c7e53aa9b52ab070d2d447ba81711e6d3e8e5da2dc0f1b95848",
+      "output_sha256": "c19b201b00a1cf13524f5b43c1bea69f47755c4d2221a9a41e59559c80892598",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-02-1.jpeg": {
+      "signature": "3df4cac96848ba7aea93f863944d8898de470276612959b51442b02e4bd7111e",
+      "output_sha256": "11ccc64a796e21f5de6dd1ef8063899ff6b93cd19f604feaf21fd4c62d6e9d1b",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-03-1.jpeg": {
+      "signature": "ac969dde47135d4217d54786599e1b82b0dd793a66c42dbab28705b3b93d2a10",
+      "output_sha256": "a0c6b972b4fd2909b369dcb7b12484b1b3f44031c4c2346e01231ebecd0bd987",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-04-1.jpeg": {
+      "signature": "1c781df3b6992176f458307150b7fb341ad52356dac5cfb0629183d21e5ec4be",
+      "output_sha256": "4577a4632be99bb18fd126692a48e0f8b0a4b633fb3608916c4a0f0aa63f71e1",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-07-1.jpg": {
+      "signature": "62b3b30d8a41f3c8c519a500baf2fd649680803bac68454a11b091db0a19358f",
+      "output_sha256": "c841b7911e0f4288575d4bda917ff3d9c36e5791214ef1669fbdc3740f5d10ff",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-08-1.jpeg": {
+      "signature": "43d16116b39cf72c1e97742770f1233898ca9987464ba2b726dd3b0ff235de05",
+      "output_sha256": "c6c8fb869297175c74a1e377acbbb5624e7e41f0756e5629e595e6391e0accf6",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-10-1.jpg": {
+      "signature": "80c2ea76a4ecedfab4e08f237c5bbc6655fd225320e96e2bfa04fe66b1bf61b7",
+      "output_sha256": "6623c6c83740f6dcdef12d9158ee7ba157d5e999fb1e1d2d9ce4d126a73e0e95",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-11-1.jpg": {
+      "signature": "23ad0d9b0d4d3d151d836feefe289f1b2ccf52d49bfae5d87e5c27dc6991383d",
+      "output_sha256": "d97ce8b046def03fe626be56b2300bba6e1601197239e70f93ff931603d123ce",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-12-1.jpg": {
+      "signature": "f09f471eebe02caf64108eac64a0295b85c15154e98af48bec8cf35a52877b80",
+      "output_sha256": "8341dd03a73e108b8159a1df5e77390637a780c72b528e9572d33ae10a5cc39e",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-13-1.jpg": {
+      "signature": "6050a8254a1306f9bef3bd0651205e4093515714175c65cf30beac9dbea4fad6",
+      "output_sha256": "40ec1fc68d2c4677a995e69d03138d492b86246e8291911780f2e1dfd0045788",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "bracelet-14-1.jpeg": {
+      "signature": "872c4e86b8c728f0bba88b37a0f7edeb6e4aec006cbee254b94e8993e192d7f8",
+      "output_sha256": "dd457433fb6a2f74bb1b050d2048282171d90d569761520a86fe475a8bcdfa72",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-01-1.png": {
+      "signature": "af2d446a29a657a8249a962021f867ebc06e29a70ece287242c687f655809c5f",
+      "output_sha256": "e699873a77afd0fe62316fbdaf5a780d78ff7f3c6287f0f55fa2a651dff147c9",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-02-1.png": {
+      "signature": "af2d446a29a657a8249a962021f867ebc06e29a70ece287242c687f655809c5f",
+      "output_sha256": "e699873a77afd0fe62316fbdaf5a780d78ff7f3c6287f0f55fa2a651dff147c9",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-03-1.png": {
+      "signature": "af2d446a29a657a8249a962021f867ebc06e29a70ece287242c687f655809c5f",
+      "output_sha256": "e699873a77afd0fe62316fbdaf5a780d78ff7f3c6287f0f55fa2a651dff147c9",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-04-1.png": {
+      "signature": "55ca86e62c9bcdb59ff2de2382ea79efc93ce9e160cf6808e9f8a3c7e3c90c29",
+      "output_sha256": "9785dd1630fdb44eba2850768645051e937361e8c3cd946da360a47c0c738e69",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-05-1.png": {
+      "signature": "b6625ec66d65e1985d25e63f7d9a5f1134fde6622c3a0d6c13595c3c4034465b",
+      "output_sha256": "63576e4b23c8d6f20012e147d26c55948f28c2cb733a8fba2aafacc4d96512e7",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-06-1.png": {
+      "signature": "ddf4f0c61c12a6d5b884063ef5cfd995b1c7822ee8ccb17384c67a933121aed3",
+      "output_sha256": "97ce9c2aec1082892a3cf21c0e890333cc2ae5e82ee1873d1fbdb6bba3772c68",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-07-1.png": {
+      "signature": "af2d446a29a657a8249a962021f867ebc06e29a70ece287242c687f655809c5f",
+      "output_sha256": "e699873a77afd0fe62316fbdaf5a780d78ff7f3c6287f0f55fa2a651dff147c9",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-08-1.png": {
+      "signature": "55ca86e62c9bcdb59ff2de2382ea79efc93ce9e160cf6808e9f8a3c7e3c90c29",
+      "output_sha256": "9785dd1630fdb44eba2850768645051e937361e8c3cd946da360a47c0c738e69",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-09-1.png": {
+      "signature": "ba6e1f94eb3f8d2055330279761a1b6cce943f9eb06cff979d758c537623c223",
+      "output_sha256": "04d8a9da8d7b0bd3a32563e3fbf20f0fc4848cfb728c5f1138bee454b525304c",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-10-1.png": {
+      "signature": "b6625ec66d65e1985d25e63f7d9a5f1134fde6622c3a0d6c13595c3c4034465b",
+      "output_sha256": "63576e4b23c8d6f20012e147d26c55948f28c2cb733a8fba2aafacc4d96512e7",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-11-1.jpg": {
+      "signature": "f9d6d60de317b9a7d40f61f481de43c386abd160500118e06180b1ea8c0d821c",
+      "output_sha256": "a5402a7fc5480c94617fb48cd0ddb790e1f07997ea908bb6e5ef28fabc46484e",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "chain-13-1.jpg": {
+      "signature": "e6863331cbe06d6bbf40836a692c7e0955abcdedde28fd726ea86b6ff21ac522",
+      "output_sha256": "1458164b5a8c6181de605de0429cf8a5ba554ed4f1692ea8512274960d6b83c2",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-05-1.jpeg": {
+      "signature": "b65a935a0b4757cfe509876c838f51c1e77187f12a0792a6fbef0f6312a9e887",
+      "output_sha256": "26587d58f2a4d5b88342acfde5a68773fcb73d0be1e20b3d2b2ad70e663b30a0",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-06-1.jpeg": {
+      "signature": "076af5047562d83917ad59fcc963b0d9e23ef30c95eb44b8e026a08c1b3ddc33",
+      "output_sha256": "8d518f9f8a5c461ca05288b18e9ea24fb5361a5526ee622ab82682fa2f78dff5",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-07-1.jpeg": {
+      "signature": "fb8ba697b1ad240503ff8253e3e639b8abdf1e8691a92c8b252c2ce31a9b7c6d",
+      "output_sha256": "cfa64e9eda243d527613771066c752d1661c3692c39b55fbff6bed7070b3e575",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-09-1.jpeg": {
+      "signature": "1038d77c78b3e07cfa8547355d0155f808ad18a4298d218aa945bfb1e5ca660d",
+      "output_sha256": "e50903ef6fa099cbd1187b1cb1a5d1f3fa0d9523a8ffcd6b6693b72cd3e7f982",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-12-1.jpeg": {
+      "signature": "3a455d9f9fc24afdacea1b93549a67a60bf2c5817bb27709080ac5127f4e9a40",
+      "output_sha256": "56a06ae6142dbce06cf9aa4d4a271bab70da94e1fd0aeab2bd02f54d9a934f30",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-13-1.png": {
+      "signature": "721849bb648954c037fbefff7f99a2e36bbf74d4c78f22178b0bb15a5c4c35e8",
+      "output_sha256": "8f9c6efda156964eeb4553f674c0d7fdaea130e57f6359bd7f3326c2a5c3df61",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-14-1.jpeg": {
+      "signature": "978b95ec690a8c3c31606b1fbd5acdd80b88cf654da37b7430ddecbc9601661c",
+      "output_sha256": "0847918552052eb54cc3649539b1097772c193ab96e1aa9b0d951cd56df1f9db",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "earrings-14-2.jpeg": {
+      "signature": "7d7979c2c466360c557f01ed4de934bab9b4bbbb228cec22b690b61e79678e80",
+      "output_sha256": "bff5b1551a8b25b7e0d240cc15c59c2f5923dccbd4cac56c9f51b28e07af56e0",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-03-1.png": {
+      "signature": "24d371e9438c1793e02631821378a3b69f08f1701af8c140db1878cabab3bd2c",
+      "output_sha256": "2ebf9713613d52d16b84dbc553cc8a72e79e1e3be5057ce03a6dd6dca5613587",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-05-1.jpeg": {
+      "signature": "e0aa8904892804742cc5f310b331eabb9b2c386559d4080898754d7c6e7a63c9",
+      "output_sha256": "7b244b94dbedcbc5ab347ef8f5b2cb4e91321280027d86bc2cdc8e9cb63f63f2",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-08-1.jpeg": {
+      "signature": "a331509512c8c8d00c9c1ec9a18aaa93d2dd35c44859092e11722b310f9437c5",
+      "output_sha256": "8361154b2466ae454d9002897d346b1c29e58dcdbafca75fd2a510df58ab1aa4",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-08-3.jpeg": {
+      "signature": "c4d021b510dc9d8c75ef6394830d5ba9b1d9caf9d124cacc02974354b190e3a2",
+      "output_sha256": "5901c3b4d24da04e0ebff4ace6ebd05cd3b3cf5e9e29823e4f6c5e599ad4b85b",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-09-1.jpeg": {
+      "signature": "ee575ddfb4f5701aa7f5f15f9534575ceeda63a16f0f726bd6fededcd09cccb2",
+      "output_sha256": "88f52f30f66beedbe07f30e819cb4addc9c922bb35caa5e13ceee7ddd5e0ebc0",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-10-1.jpg": {
+      "signature": "3558f4ad514f31c914233dbbc639bbc4b6aa89d96d3f28a08bfddf6d7a2fd1d9",
+      "output_sha256": "1624d4e97473db395ae8f22aeb712a0122fb40ca4a0f21a47bfbddfb2b3479cc",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-11-1.png": {
+      "signature": "8e31368958457892f85f1ba96bb0a5f03b5f1e9a49e527aeb60567630181da6c",
+      "output_sha256": "f4ed5838c7f6a2f3e2d6dd816cbcd15d3d2cd92d86175e9af985993af1c776ae",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-11-2.jpg": {
+      "signature": "22d46ec07e4daa60fc7eff9cff2916bdd5f77218058b1f4fbc013e25adcb59a4",
+      "output_sha256": "463481c2e018e9a7662af5fa6632e4d0fac6a30a9fce03d8c148ade81285e916",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-11-3.jpg": {
+      "signature": "abca8b3648a7b8e9de861d1f3a90ce3f6d2fa1e457c11b930d2b62de9b32c31b",
+      "output_sha256": "d1d71eaa0e63307a322066704c390a3df826eeb2a6a55ab5fe1d72a066cffb45",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-12-1.jpg": {
+      "signature": "45e81c24f2e60e6930f5ccedd569ebcd604495e6fb8204272841855759c22f00",
+      "output_sha256": "7454ec393991e5c5ab9f12337d9c6dc00d51dca2dcbd678a1ba94cfd84c399e6",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-13-1.jpg": {
+      "signature": "300db7ef89e1eec853c63156e3846e32eced7b9a666af45d455d75812b7ce426",
+      "output_sha256": "6b10e80633239dcb4670d7ea64e8cdb3feb8f63036c52480677476db61214987",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "necklace-14-1.jpeg": {
+      "signature": "6d4ddc1be79fd553207c433e006695f7e99c2165a6fc6fe69fbeca0547d7cbc8",
+      "output_sha256": "b8cff0d15cb16333772f5ce9ff6b302b8d6d8636acf8544c4f2c091e8bcdba0f",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-01-1.jpg": {
+      "signature": "5dbaf40ba456b4f40437a82875ebee352a2f3b2b14c55b807e8644e35ecf580b",
+      "output_sha256": "7f4e568f904b75b367db76c1b0475bd489b1016bdbbbb507319ce415f4c6a70b",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-02-1.jpg": {
+      "signature": "74176eda5aba456eeb8523a388e58765919b9038c5e140573fb92782d524b14c",
+      "output_sha256": "316c67884537590b1f4c227e6aa46d227d38994037060d5ff1f0b01f9efc8e3a",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-03-1.jpg": {
+      "signature": "9f3196d8930fcbbafc97431929e34a3865bedd70cfdd7d04b367241a1f534bef",
+      "output_sha256": "234e9fd84430b2ccd18b3b0e86c27422327e0a5153917c0c7aaf7c9e08b80bb5",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-04-1.jpeg": {
+      "signature": "203fc266bc85c2f81104390e7623dbad508e09abe8091e9aca8fa100ed68aa9d",
+      "output_sha256": "8b1b3374c40e768ae9ebbdd84fa6874f60652504d5ea5e6bdfb79cd53bb57fa5",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-05-1.jpeg": {
+      "signature": "3243322baa2fede2f2d4ead9b574f26edfdfa1eab67a92e4b2fa638951af151b",
+      "output_sha256": "609bd744aa0a79b23ac61b7d88d261fd0d09b4b7e8b6788dab52b89493e64e0b",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-06-1.jpg": {
+      "signature": "e4a4af686b0177dac18fd01b1001d6e84783d4eaa608e14593cec8a01b5b2351",
+      "output_sha256": "adf387f13c56a00785d805bee0484928b21b48c80aae9a4e1b874ba2b6fdd771",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-08-1.png": {
+      "signature": "bf1f825cb473f3cae7a3ca1099ae27b6bf99cb36b6be0227f9622a292e877b55",
+      "output_sha256": "f987e0c518460ccaba0284786da6dda5a8c7d3cad4274054182a6ae6c30a6239",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-10-1.jpeg": {
+      "signature": "16834368edcdf90711dbc944f4bb4b163aaa12dda098f98bfad993a82c3e4cd4",
+      "output_sha256": "57972214c66ad5aa470355d6b2dd9a9eb9168f28385e9c2d25b6321bff871585",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-11-1.jpg": {
+      "signature": "f253dd70190ddcace9a95fe85ad9ed19463bc2600530906ac38097ba4e3ca9f6",
+      "output_sha256": "791735a3e4dc10c644b26f9e064c8049c9ac74f6fd6dc162e86f8b3942491683",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-12-1.jpg": {
+      "signature": "4d032a0dc915c59bde174c99cf7a362455859868f1d060ef135c1647bcff71d8",
+      "output_sha256": "2288dd03126399c53d93959f636c9be473b20a6950d6e58d517623c9e95f660d",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-13-1.jpeg": {
+      "signature": "a59aefda761756c82235b1917822c7d51e21dbea564b65570b6023887612bc8a",
+      "output_sha256": "7486baba00ef0b743949bb76e65dad10432149eec98dc83bed8484ab2aef9813",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "pendant-14-1.jpeg": {
+      "signature": "cd21ab629a2541a84806e93792f10b1c35dc3fb447cd535aa17eafc58f91a7c6",
+      "output_sha256": "05fc9d551a2e36865d495ec58bec03e91243fba6d99310fa2795c978222652e1",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-06-1.jpeg": {
+      "signature": "56a9bb91ee8d90cb2c3761ca038ec4603f0a1ba33d7959d43917dc7764b36273",
+      "output_sha256": "b608e20ccb8635a1efc5a7af7dd499ee767e8abe7dbaf020c07f74e58857ac18",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-08-1.jpg": {
+      "signature": "dff8962a995e6b7fa05215879b027dc994395597b10d48eb88c4f06391be11dc",
+      "output_sha256": "ecec644ab81afbbd13c24d2c6503acdf39a0f7b27a68c5fcdbba10fb8e1ef5cd"
+    },
+    "ring-09-1.jpeg": {
+      "signature": "df43147c0d70fc6ef8a8d02260a05898defbf8bec4574fc9eede0a07eb37a5ab",
+      "output_sha256": "4ec7423fc7237437824e72547048491351c44e902d1ecfe2bd3f312f6d40862e",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-10-1.jpeg": {
+      "signature": "37b3b1d5fad0cd5ec1b46ae31789dee418ee2fdbdd168d140ff1d8856bce9a65",
+      "output_sha256": "fef52602c803a3c653e652c331584229efae2d4f208bb93e87654d1f2d735b0e",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-11-1.jpeg": {
+      "signature": "5826061a2c1786815fa93134b5b21d373da73860a1ec8dd07592f2448531c267",
+      "output_sha256": "c8dc9558e889655a624aaf451d71cdd3e25a05623603f9b9a3b32aeca2d0de06",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-13-1.jpeg": {
+      "signature": "0c76ac9439f963da996b0f5f5aec911741f5ce2ca23004b31132e60d71558191",
+      "output_sha256": "93aae7908c93f77ac734c9adc24ebee4827f798ace1d419e563d878bdfa00f38",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-14-1.jpeg": {
+      "signature": "afcc76127f48b53eff566e0e10a8cfb1686972e2ed40b3d78717783a9c38626a",
+      "output_sha256": "4e236b010813cf3e2dc5a9645523d6fe89f839cee35feabdb7b5397fc4db56ac",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-14-2.jpeg": {
+      "signature": "d2e15267a1141f1b855f8c6b25f732b8580df225b037bed1fd3941aa717832c8",
+      "output_sha256": "9fc9ace5b190b5736acb9aec906a73019cb9d93fae8b617446722d638a24e4c1",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "ring-14-3.jpeg": {
+      "signature": "af27b81dd1018894ac7b31cdbf9c4eff0a7081bd1bd525f53c69940456abe82c",
+      "output_sha256": "4fe8603fc37ef1eca9353dba10f773dc37004433ce577fc81a97f7981f6fed83",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-01-1.jpg": {
+      "signature": "22bc8e8108d0b2c6aa36e863d2431871705a4134e36305b1890ff5458f34f92f",
+      "output_sha256": "039409a96fd8066d754937a762b48addd1fa4ef25783ec63670294cbca43ba1e",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-04-1.png": {
+      "signature": "4995031c37bf0ac27b7723440f9d5bb9ad0c0d9888029c6a776d76ca52b03070",
+      "output_sha256": "ba222f15e62df97b1850dc6600237b01ef68ad85483cbb9414445add70f91e86",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-05-1.png": {
+      "signature": "efe47100f738ace11cd16fe33769eca15f55b63fb09f054a3106f36bf8e8edac",
+      "output_sha256": "26d50fa53ebd88de7f3f9ebb61746d4dd7cd78c83867a1b9826df59326eeec1a",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-06-1.png": {
+      "signature": "f47eafad19a455116348a9a975cbc19802e81f8570cbcdd7b03dfeec9542d72a",
+      "output_sha256": "02b937981bbde0a489eddd2edf5a5c7649a9318502d797afa071a2a3d10ab0c2",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-07-1.png": {
+      "signature": "7f229a9a15f209e04875add806fbe07bbf8513bd46bb3812a5b991d2160f0f8b",
+      "output_sha256": "92695d88faaf48ab2ae6c18ac138439af2b2ab177c1bc3f18c8805a3abd53e62",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-08-1.png": {
+      "signature": "5bd9d85490c398014c7bdf6b2616f6f115334b0a7c2ab958dfe41465d3960337",
+      "output_sha256": "c630798e5e83f61d358fce45ae10d37160de43c9d026685bc79e7343fa67c7ed",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-09-1.png": {
+      "signature": "466f30e0b98435daf40ff4f7ccf38394aeb028d04f4a0a241ae508109e7e6a22",
+      "output_sha256": "b95897931e4d0bbe6704c37bca826de2a312ac45e5578e411c0961f5e3f016c2",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-10-1.png": {
+      "signature": "f7f7b51adb1f98ad5258f5e78285aa9ace3c81caa3dfac28da06b7ea996a44e4",
+      "output_sha256": "423e3c7d56e933c9726b3359f1afa7677ebbe65e6af9a56d7d83789c7e15b765",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-11-1.jpg": {
+      "signature": "bf274d80a1d2c2446f531f2cafcf0ace2ff6da652a7be0db3a446f39482670d9",
+      "output_sha256": "8d20c8e5c1ab87f9f319155a8f17dd788868101ea4a3e05ad35e95e7dfc3ce6d",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-12-1.jpeg": {
+      "signature": "9a8fbbb378ad215550de8f68151b49c3abd29f2320d4be40e87f4dff9a38343f",
+      "output_sha256": "cd4a81c3c3a48d9abe03a30a39abaa94a1d91f26fb004c4e86f9dbd1a9680c82",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-13-1.jpg": {
+      "signature": "12c4a8aac1edd4332017c19cfcb43c96b855e37e262ebae8223fa2d9746fa434",
+      "output_sha256": "75eae5eddaa487a01544b833fe4e6ac2ed03cae7920017b58d4f76822191460f",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    },
+    "wedding-14-1.jpg": {
+      "signature": "51b31ac5349c993ba4bc2376f767385cd1a1bee688880547ce9581fad68f4027",
+      "output_sha256": "538c492203654c516a56c4d60d46679d5f6080a8a40bd4e8ed0b117e65d838b4",
+      "review": "Existing preview baseline; newly changed images require renewed review."
+    }
+  }
+}
